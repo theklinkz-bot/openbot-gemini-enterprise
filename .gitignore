@@ -1,0 +1,13 @@
+vendor/
+data/
+__pycache__/
+*.pyc
+*.log
+*.dpapi
+*.pending
+*.enabled
+setup-url.txt
+Gemini Enterprise Gateway.vbs
+.env
+.env.*
+*.curl
